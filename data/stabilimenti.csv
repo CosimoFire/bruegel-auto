@@ -1,0 +1,257 @@
+id;paese;citta;costruttore;produce;tipo;marchi;lon;lat;dip;dip_min;dip_max
+acea-26d15a602827;Austria;Bad Leonfelden;MIBA;Batteries;Batteries;Battery cells;14,30751884;48,5238825;700;400;1200
+acea-22b3f977c7eb;Austria;Graz;MAGNA STEYR;Passenger cars;Passenger cars;BMW, Fisker, JLR, Mercedes-Benz, Toyota;15,439504;47,070714;10000;7500;13000
+acea-345a1b8914ab;Austria;Premstätten;IVECO GROUP;Heavy duty vehicles;Heavy duty vehicles;Magirus firefighting vehicles;15,44321888;46,960989;1400;700;2500
+acea-0d4d3f98d005;Austria;Steyr;BMW GROUP;Engines/Electric motors;Engines/Electric motors;Diesel and petrol engines for BMW and MINI;14,4504287;48,0541873;4700;4500;5000
+acea-97b5fe90ba3a;Austria;Steyr;STEYR AUTOMOTIVE;Heavy duty vehicles;Heavy duty vehicles;Volta Trucks;14,41827;48,05009;2000;1500;2600
+acea-207fc71aaad7;Belgium;Forest (Brussels);VOLKSWAGEN GROUP;Passenger cars, Batteries;Passenger cars;Audi;4,324834;50,813433;0;0;0
+acea-fe9ae92d8489;Belgium;Gembloux;AUTOMOBILES GILLET;Passenger cars;Passenger cars;Gillet sports cars;4,724683631;50,4975755;800;400;1400
+acea-ff052f390e1e;Belgium;Gent;VOLVO CAR CORPORATION (GEELY);Passenger cars, Batteries;Passenger cars;"Volvo; Battery packs";3,717424;51,054342;6500;4900;8500
+acea-4f1291b67050;Belgium;Oostakker (Gent);VOLVO GROUP;Heavy duty vehicles, Batteries;Heavy duty vehicles;"Volvo Trucks; Lithium-ion battery packs";3,7858214;51,0852081;3500;2600;4600
+acea-5fd0ae4a6db4;Belgium;Roeselare;VDL GROUP;Buses;Buses;VDL Jonckheere;3,129447;50,949909;500;300;900
+acea-bf778e8c2d2d;Belgium;Sint-Truiden;SOLITHOR;Batteries;Batteries;Rechargeable all-solid-state lithium batteries;5,2187456;50,814777;700;400;1200
+acea-6901a41a5e32;Belgium;Staden;MOL CY;Heavy duty vehicles;Heavy duty vehicles;Mol special trucks;3,014574;50,974651;1700;900;3000
+acea-c61d72233f02;Croatia;Sveta Nedjelja;RIMAC GROUP;Passenger cars, Engines/Electric motors, Batteries;Passenger cars;"Rimac electric hypercars; Battery packs; Electric powertrain systems";15,7755713;45,796376;2000;1500;2600
+acea-28155f8823e1;Czechia;Kolin;TOYOTA MOTOR EUROPE;Passenger cars;Passenger cars;Toyota;15,202728;50,027329;3500;2600;4600
+acea-91a8655ffbd5;Czechia;Koprivnice;TATRA;Heavy duty vehicles;Heavy duty vehicles;Tatra heavy trucks, military vehicles;18,14481;49,59947;1700;900;3000
+acea-27a31bee5a0b;Czechia;Kvasiny;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Skoda, Seat;16,263234;50,212494;7000;5300;9100
+acea-78a0c99d8403;Czechia;Libchavy;SOR;Buses;Buses;Sor;16,38904;50,005475;600;300;1100
+acea-0e26378524d5;Czechia;Mladá Boleslav;VOLKSWAGEN GROUP;Passenger cars, Engines/Electric motors, Batteries;Passenger cars;"Škoda; Petrol engines; Battery packs";14,908438;50,413425;29100;26000;31000
+acea-d9932c1e22f9;Czechia;Nosovice;HYUNDAI MOTOR EUROPE;Passenger cars, Batteries;Passenger cars;Hyundai;18,426336;49,660725;3200;2400;4200
+acea-de6462f4c30d;Czechia;Plzeň;SKODA GROUP;Buses;Buses;Škoda;13,357778;49,741944;500;300;900
+acea-3cf9a26b1d21;Czechia;Vysoké Myto;IVECO GROUP;Buses;Buses;Iveco;16,164168;49,954264;4000;3000;5200
+acea-19b18fb4dbb4;Finland;Karjaa;SISU AUTO;Heavy duty vehicles;Heavy duty vehicles;Sisu heavy truck & special vehicles;23,661911;60,07139;700;500;900
+acea-5105f8ce462d;Finland;Salo;VALMET AUTOMOTIVE;Batteries;Batteries;Lithium-ion battery packs;23,10380009;60,3897028;700;500;900
+acea-bffc9503a98d;Finland;Uusikaupunki;VALMET AUTOMOTIVE;Passenger cars, Batteries;Passenger cars;"AMG, Mercedes-Benz; Lithium-ion battery modules and battery packs";21,422542;60,800202;1500;1100;2000
+acea-1fdd4643b826;Finland;Varkaus;SKELETON;Batteries;Batteries;;27,8876688;62,2810118;700;400;1200
+acea-6798dd0e368a;France;Albi;SAFRA;Buses;Buses;Safra, Hycity hydrogen buses;2,09505129;43,9178355;600;300;1100
+acea-d2c8289dc7bd;France;Angers;VOLKSWAGEN GROUP;Heavy duty vehicles, Buses;Heavy duty vehicles;Scania;-0,563166;47,478419;2400;1200;4200
+acea-15f4df3920df;France;Annonay;IVECO GROUP;Buses;Buses;Iveco;4,667349;45,239403;1400;1100;1800
+acea-523dc5366804;France;Batilly (Metz);RENAULT (SOVAB);Light commercial vehicles;Light commercial vehicles;Renault, Nissan;5,972459;49,164711;2800;2100;3600
+acea-105926d53c73;France;Billy-Berclau (Douvrin);AUTOMOTIVE CELLS COMPANY (ACC);Batteries;Batteries;"Lithium-ion battery cells and modules; JV with Stellantis, Mercedes-Benz and TotalEnergies";2,845806539;50,5207482;1600;1000;1800
+acea-3560a70d95c7;France;Blainville-sur-Orne;VOLVO GROUP;Heavy duty vehicles;Heavy duty vehicles;Renault Trucks, Volvo Trucks;-0,29816055;49,2118598;2200;1700;2900
+acea-1bfd7fe09bd7;France;Bourbon Lancy;IVECO GROUP;Engines/Electric motors;Engines/Electric motors;Fiat Powertrain Technologies (FPT);3,773899;46,61921;1200;900;1600
+acea-15387019a6fe;France;Bourg-en-Bresse;VOLVO GROUP;Heavy duty vehicles;Heavy duty vehicles;Renault Trucks;5,225501;46,205167;4500;3400;5900
+acea-e6cd12420bf2;France;Carros;MDI;Passenger cars, Engines/Electric motors;Passenger cars;Compressed air cars;7,18712;43,792389;900;500;1600
+acea-db88e533f734;France;Cléon;EBUSCO;Buses;Buses;Ebusco electric buses;1,048496947;49,3158196;600;300;1100
+acea-4e160184ee54;France;Cléon;RENAULT GROUP;Engines/Electric motors, Batteries;Engines/Electric motors;"Combustion and electric; lithium-ion battery packs";1,032768;49,315798;3500;2600;4600
+acea-5c64886ce8b8;France;Dieppe;RENAULT GROUP;Passenger cars;Passenger cars;Alpine;1,077483;49,922992;400;300;500
+acea-1b7b72492c52;France;Douai;RENAULT GROUP;Passenger cars, Batteries;Passenger cars;Renault;3,080602;50,367874;2800;2600;3000
+acea-fcdff6f31647;France;Douvrin;STELLANTIS;Engines/Electric motors;Engines/Electric motors;Electric, petrol and diesel for Peugeot, Citroen, Opel/Vauxhall and DS;2,83204;50,510541;1200;900;1600
+acea-dab59821c82f;France;Ergué-Gabéric;BOLLORE;Buses, Batteries;Buses;EV Bluebus, Bluesolutions (Lithium-ion polymer batteries);-4,01222808;48,0103418;900;500;1600
+acea-1efe30f4b6f6;France;Flins;RENAULT GROUP;Passenger cars;Passenger cars;Renault;1,87006;48,962687;2000;1500;2600
+acea-cc3af11e877f;France;Grenoble;VERKOR;Batteries;Batteries;Alpine;5,710202634;45,2007116;700;400;1200
+acea-bb7769f36624;France;Hambach;INEOS;Passenger cars;Passenger cars;Off-Road Grenadier;7,041725;49,061083;1300;1000;1700
+acea-361ae28c58d2;France;Herrlisheim;THYSSENKRUPP;Engines/Electric motors;Engines/Electric motors;Mercedes;7,920513012;48,7480727;1400;700;2500
+acea-75a23cebc444;France;Hordain;STELLANTIS (SEVELNORD);Light commercial vehicles, Batteries;Light commercial vehicles;"Peugeot, Citroën, Opel/Vauxhall, Fiat and Toyota; battery packs";3,312659;50,262392;2500;1900;3300
+acea-72478e27706c;France;Ligny-en-Barrois;DAIMLER TRUCK;Buses;Buses;Mercedes-Benz by EvoBus;5,32397;48,68827;700;400;1200
+acea-2c3b99571571;France;Maubeuge;RENAULT GROUP;Light commercial vehicles, Batteries;Light commercial vehicles;"Renault, Mercedes-Benz, Nissan; drive batteries";3,9674;50,280228;2100;1600;2700
+acea-9dbc14c15eab;France;Molsheim;BUGATTI RIMAC;Passenger cars;Passenger cars;Bugatti;7,492;48,5404;3000;1500;5300
+acea-82436b7362d9;France;Molsheim;DAIMLER TRUCK;Heavy duty vehicles;Heavy duty vehicles;Mercedes-Benz custom tailored trucks;7,5178083;48,539254;1900;1000;3300
+acea-41ab94588acc;France;Mulhouse;STELLANTIS;Passenger cars, Batteries;Passenger cars;"DS, Peugeot; Assembly of drive batteries";7,335888;47,750839;5000;3800;6500
+acea-f4d5acacddc0;France;Nersac;AUTOMOTIVE CELLS COMPANY (ACC);Batteries;Batteries;JV with Stellantis, Mercedes-Benz and TotalEnergies;0,063730302;45,6311586;600;300;1100
+acea-b613b3ffa27a;France;Onnaing (Valenciennes);TOYOTA MOTOR EUROPE;Passenger cars;Passenger cars;Mazda, Toyota;3,593096;50,396215;5000;4700;5300
+acea-de0800ddf2ea;France;Poissy;STELLANTIS;Passenger cars;Passenger cars;DS, Opel;2,046982;48,929584;3000;2300;3900
+acea-e50c5ec22596;France;Rennes;STELLANTIS;Passenger cars;Passenger cars;Citroën, Peugeot;-1,677793;48,117266;2000;1500;2600
+acea-65d038defa8d;France;Rorthais;IVECO GROUP;Buses;Buses;Heuliez, Iveco;-0,707339;46,916446;500;300;900
+acea-e54846d8a241;France;Sandouville;RENAULT GROUP;Light commercial vehicles;Light commercial vehicles;Renault, Nissan, Mitsubishi;0,31919;49,496903;2200;1700;2900
+acea-1e9388341358;France;Sochaux;STELLANTIS;Passenger cars, Batteries;Passenger cars;"DS, Peugeot; Drive battery packs";6,830703;47,513075;7000;5300;9100
+acea-6c8e7ae321af;France;Trémery;STELLANTIS;Engines/Electric motors;Engines/Electric motors;Electric and conventional;6,224908;49,246379;2500;1900;3300
+acea-67f0bf6d9565;France;Vénissieux;VOLVO GROUP;Engines/Electric motors;Engines/Electric motors;Volvo Group;4,884465;45,699594;2500;1900;3300
+acea-24a106a1453c;Germany;Aachen;B-ON;Light commercial vehicles;Light commercial vehicles;Electric vans;6,178915656;50,7840412;2000;1000;3500
+acea-24bb3cb7a6e6;Germany;Aachen;NEXT.E.GO MOBILE;Passenger cars;Passenger cars;e.GO electric mini cars;6,1328486;50,7752131;0;0;0
+acea-a0f3e8b61dee;Germany;Affalterbach;MERCEDES-BENZ GROUP;Engines/Electric motors;Engines/Electric motors;AMG;9,32356;48,920349;1700;900;3000
+acea-da1ec414b382;Germany;Arnstadt;CATL;Batteries;Batteries;BMW & Mercedes lithium-ion batteries;10,9475879;50,8625709;2000;1500;2600
+acea-c62bce04bd3b;Germany;Bayerbach bei Ergoldsbach;EVUM MOTORS;Light commercial vehicles;Light commercial vehicles;aCar;12,29551156;48,7050237;1600;800;2800
+acea-18fe4a721a22;Germany;Berlin;MERCEDES-BENZ GROUP;Engines/Electric motors;Engines/Electric motors;Mercedes-Benz;13,404954;52,520007;2500;1900;3300
+acea-1b420180ddc1;Germany;Bremen;MERCEDES-BENZ GROUP;Passenger cars;Passenger cars;Mercedes-Benz;8,801694;53,079296;12500;9400;16500
+acea-c0360478aa1a;Germany;Brunswick (Braunschweig);VOLKSWAGEN GROUP;Batteries;Batteries;Volkswagen;10,51898856;52,2934302;7000;5300;9100
+acea-49fa9ab99bf5;Germany;Chemnitz;VOLKSWAGEN GROUP;Engines/Electric motors;Engines/Electric motors;Volkswagen;12,92137;50,827845;1800;900;3200
+acea-062de9e05557;Germany;Dingolfing;BMW GROUP;Passenger cars, Batteries;Passenger cars;BMW;12,485198;48,643481;18500;18000;19000
+acea-08ae4b31f135;Germany;Dortmund;AEQUITA;Light commercial vehicles, Buses;Light commercial vehicles;Mercedes-Benz minibuses;7,465298;51,513587;2200;1100;3900
+acea-a2ff4170fc08;Germany;Dresden;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Volkswagen;13,737262;51,050409;300;200;400
+acea-44859864dc2b;Germany;Düren;B-ON;Light commercial vehicles;Light commercial vehicles;Electric vans;6,451005323;50,80681;2000;1000;3500
+acea-1a190dcda769;Germany;Düsseldorf;MERCEDES-BENZ GROUP;Light commercial vehicles;Light commercial vehicles;Mercedes-Benz;6,773456;51,227741;6000;4500;7800
+acea-a621697ac0e3;Germany;Eisenach;STELLANTIS;Passenger cars, Batteries;Passenger cars;"Opel/Vauxhall; Battery packs";10,314687;50,979572;1400;1100;1800
+acea-bc97c099075e;Germany;Emden;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Volkswagen;7,206009;53,359403;8000;6000;10500
+acea-42a8d68e9c20;Germany;Ergolding (Landshut);BMW GROUP;Engines/Electric motors;Engines/Electric motors;"Electric motors and range extender; Hydrogen-electric drive train";12,15212686;48,561132;3700;2800;4800
+acea-c1321269e23e;Germany;Greding;VANWALL;Passenger cars;Passenger cars;Vanwall hypercars;11,33774574;49,0480258;800;400;1400
+acea-725bb06acbd5;Germany;Grünheide;TESLA MOTORS;Passenger cars, Batteries;Passenger cars;Tesla;13,791896;52,39399;10700;9500;12000
+acea-29792ca08b56;Germany;Hannover;VOLKSWAGEN GROUP;Passenger cars, Light commercial vehicles;Passenger cars;Volkswagen;9,73201;52,375892;14000;10500;18000
+acea-ede788ab621f;Germany;Heide;NORTHVOLT;Batteries;Batteries;Lithium-ion battery cells;9,05953787;54,1953315;0;0;0
+acea-39ea83c3467a;Germany;Heilbronn;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Audi;9,167804;49,178787;4000;3000;5200
+acea-2724bd56d367;Germany;Herne;CENNTRO;Light commercial vehicles, Batteries;Light commercial vehicles;"Cenntro electric vans; Battery packs";7,166829327;51,5274932;2200;1100;3900
+acea-61624654514c;Germany;Heusweiler;SVOLT;Batteries;Batteries;Battery modules and packs;6,930640689;49,3649043;700;400;1200
+acea-492cc6dedb5f;Germany;Hildburghausen;LION SMART;Batteries;Batteries;Battery cells, battery packs;10,75753906;50,4234904;700;400;1200
+acea-8cc6fb167bb2;Germany;Ingolstadt;VOLKSWAGEN GROUP;Passenger cars, Batteries;Passenger cars;Audi;11,425754;48,766535;40000;30000;52000
+acea-d2a06f624254;Germany;Kamenz;MERCEDES-BENZ GROUP;Batteries;Batteries;Mercedes-Benz, Smart;14,08938436;51,2993257;800;400;1400
+acea-61b0689d12b5;Germany;Kirchardt;VALMET AUTOMOTIVE;Batteries;Batteries;Battery management systems (BMS), modules and packs;9,009647095;49,2044988;600;300;1100
+acea-7febf193732d;Germany;Köln;ASTON MARTIN;Engines/Electric motors;Engines/Electric motors;Aston Martin;6,959467739;51,0050958;1400;700;2500
+acea-ec4ef652d401;Germany;Köln;FORD OF EUROPE;Passenger cars;Passenger cars;Ford;6,960279;50,937531;12000;9000;15500
+acea-619c9d4563a3;Germany;Leipzig;BMW GROUP;Passenger cars, Batteries;Passenger cars;"BMW, Mini; Battery modules";12,4532071;51,4025447;5500;4100;7200
+acea-2a6bead0409b;Germany;Leipzig;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Porsche;12,373075;51,339696;5000;3800;6500
+acea-0ac27b101f07;Germany;Ludwigsfelde;MERCEDES-BENZ GROUP;Light commercial vehicles;Light commercial vehicles;Mercedes-Benz;13,261627;52,301144;2000;1500;2600
+acea-64c2e4b3bee7;Germany;Ludwigsfelde;MICROVAST;Batteries;Batteries;;13,28362328;52,3280103;700;400;1200
+acea-256acada18ef;Germany;Mannheim;DAIMLER TRUCK;Buses, Engines/Electric motors, Batteries;Buses;"Mercedes-Benz, EvoBus; truck engines; battery packs (InnoLab Battery)";8,466039;49,487459;7600;7000;8000
+acea-2ea24c321f99;Germany;Munich;VOLKSWAGEN GROUP;Heavy duty vehicles;Heavy duty vehicles;MAN heavy trucks;11,581981;48,135125;9000;6800;11500
+acea-4bbdd4688301;Germany;Neckarsulm;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Audi;9,228709;49,192258;15500;11500;20000
+acea-7258a563c609;Germany;Neu-Ulm;DAIMLER TRUCK;Buses;Buses;Mercedes-Benz, Setra, EvoBus;10,00604;48,390604;3900;2900;5100
+acea-b496978ac739;Germany;Osnabrück;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Volkswagen, Porsche, Skoda;8,047179;52,279911;2300;1700;3000
+acea-6587234209f5;Germany;Ostfildern;GEHRING;Engines/Electric motors;Engines/Electric motors;Electric motors;9,26447148;48,7300324;1400;700;2500
+acea-43b6c4f9995d;Germany;Rastatt;MERCEDES-BENZ GROUP;Passenger cars;Passenger cars;Mercedes-Benz;8,20591;48,859117;6500;4900;8500
+acea-65c0f99ba053;Germany;Regensburg;BMW GROUP;Passenger cars, Batteries;Passenger cars;"BMW; Battery modules";12,101624;49,01343;9000;6800;11500
+acea-042913c5022e;Germany;Rüsselsheim;STELLANTIS;Passenger cars, Light commercial vehicles;Passenger cars;Opel/Vauxhall;8,421698;49,98875;8000;6000;10500
+acea-c9e7a8d1e13a;Germany;Saarlouis;FORD OF EUROPE;Passenger cars;Passenger cars;Ford;6,752286;49,313461;1000;800;1300
+acea-d948992a8093;Germany;Sindelfingen;MERCEDES-BENZ GROUP;Passenger cars;Passenger cars;Mercedes-Benz;9,004405;48,707456;35000;26500;45500
+acea-4e7f741b4754;Germany;Stuttgart-Zuffenhausen;VOLKSWAGEN GROUP;Passenger cars, Engines/Electric motors;Passenger cars;Porsche;9,168805;48,833251;25000;19000;32500
+acea-c5d330076446;Germany;Ulm;IVECO GROUP;Heavy duty vehicles;Heavy duty vehicles;Iveco;9,987608;48,401082;3000;2300;3900
+acea-2036e4cec7c0;Germany;Untertürkheim (Stuttgart);MERCEDES-BENZ GROUP;Engines/Electric motors, Batteries;Engines/Electric motors;Mercedes-Benz;9,256159;48,785674;16000;12000;21000
+acea-51352fcdbfd6;Germany;Willstätt;LECLANCHÉ;Batteries;Batteries;Batteries for buses;7,884974;48,5400075;700;400;1200
+acea-8d9bc67a8b0d;Germany;Wolfsburg;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Volkswagen, Seat;10,786546;52,42265;70000;65000;72000
+acea-f827de998fc7;Germany;Wörth;DAIMLER TRUCK;Heavy duty vehicles;Heavy duty vehicles;Mercedes-Benz;8,257338;49,051442;9700;9000;10500
+acea-3a40fa8f4868;Germany;Zwickau;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Audi, Cupra, Volkswagen;12,473372;50,710217;9000;6800;11500
+acea-4fb5cd8f678d;Hungary;Esztergom;SUZUKI;Passenger cars;Passenger cars;Suzuki;18,743445;47,788395;3000;2300;3900
+acea-a8bff32c6a32;Hungary;Győr;KRAVTEX-KÜHNE GROUP;Buses;Buses;Credobus;17,66416681;47,683905;500;300;900
+acea-8f76ee76e61c;Hungary;Győr;VOLKSWAGEN GROUP;Passenger cars, Engines/Electric motors;Passenger cars;Audi;17,650397;47,687457;12000;9000;15500
+acea-145bf5c9094c;Hungary;Göd;SAMSUNG SDI;Batteries;Batteries;Battery cells;19,17191962;47,6811541;6000;4500;7800
+acea-e8bd8e2c75e3;Hungary;Kecskemet;MERCEDES-BENZ GROUP;Passenger cars;Passenger cars;Mercedes-Benz;19,689686;46,896371;4500;3400;5900
+acea-fd588b06a6f0;Hungary;Komaróm;BYD;Buses;Buses;BYD electric buses;18,0833677;47,7451335;600;300;1100
+acea-cb26668e0c54;Hungary;Szentgotthárd;STELLANTIS;Engines/Electric motors;Engines/Electric motors;Opel, Peugeot, Citroen, DS;16,285398;46,950004;1000;800;1300
+acea-d9a482cffdda;Italy;Bologna;INDUSTRIA ITALIANA AUTOBUS;Buses;Buses;Vivacity, Citymood;11,342616;44,494887;600;300;1100
+acea-a42067952f57;Italy;Brescia;IVECO GROUP;Heavy duty vehicles;Heavy duty vehicles;Iveco;10,211802;45,541553;2000;1500;2600
+acea-fdc873be5abb;Italy;Cassino;STELLANTIS;Passenger cars;Passenger cars;Alfa Romeo, Maserati;13,833378;41,490789;2500;1900;3300
+acea-3d4083f2707f;Italy;Cento (Ferrara);STELLANTIS;Engines/Electric motors;Engines/Electric motors;Diesel engines;11,290816;44,731532;1000;800;1300
+acea-53363f8fb791;Italy;Flumeri;INDUSTRIA ITALIANA AUTOBUS;Buses;Buses;Vivacity, Citymood;11,342616;44,494887;600;300;1100
+acea-79810cf13a8b;Italy;Foggia;IVECO GROUP;Buses, Engines/Electric motors;Buses;by FPT Powertrain Technologies;15,54463;41,462198;1500;1100;2000
+acea-439c25c54760;Italy;Frosinone;ICAP GROUP;Buses;Buses;Tecnobus electric minibuses;13,28893643;41,6256153;500;300;900
+acea-96283598f658;Italy;Macchia d'Isernia;DR MOTOR;Passenger cars;Passenger cars;DR (Chery);14,167261;41,562027;3000;1500;5300
+acea-e7ff2975ddea;Italy;Maranello;FERRARI;Passenger cars, Engines/Electric motors, Batteries;Passenger cars;Ferrari;10,866683;44,526302;5000;3800;6500
+acea-6373d0443325;Italy;Melfi (Potenza);STELLANTIS;Passenger cars;Passenger cars;Fiat, Jeep;15,653109;40,993314;4900;4500;5200
+acea-8906995e0bb8;Italy;Mirafiori (Torino);STELLANTIS;Passenger cars, Engines/Electric motors, Batteries;Passenger cars;"Abarth, Fiat, Maserati; Electric drive motors";7,588697;45,021022;11000;8300;14500
+acea-06fe00a9d3fc;Italy;Modena;STELLANTIS;Passenger cars;Passenger cars;Maserati;10,925227;44,647128;1000;800;1300
+acea-cd429358a965;Italy;Passignano sul Trasimeno;RAMPINI;Buses;Buses;Electric and hydrogen bus;12,11628079;43,1988755;200;100;400
+acea-975268190fe3;Italy;Piacenza;IVECO GROUP;Heavy duty vehicles;Heavy duty vehicles;Iveco Astra extra heavy special vehicles;9,741693963;45,0431468;1400;700;2500
+acea-15d504cbc37a;Italy;Pomigliano d'Arco (Napoli);STELLANTIS;Passenger cars;Passenger cars;Alfa Romeo, Dodge, Fiat;14,382912;40,91013;4500;3400;5900
+acea-fe1bc31bfe0b;Italy;Pontedera (Pisa);PIAGGIO;Light commercial vehicles;Light commercial vehicles;Piaggio;10,636359;43,662516;2000;1500;2600
+acea-19e2077da5e6;Italy;Pratola Serra;STELLANTIS;Engines/Electric motors;Engines/Electric motors;Alfa Romeo, Fiat, Jeep (diesel engines);14,851785;40,987369;1500;1100;2000
+acea-f3d8c0c65108;Italy;San Cesario Sul Panaro;PAGANI;Passenger cars;Passenger cars;Pagani sports cars;11,034807;44,562105;800;400;1400
+acea-c77a87a847c2;Italy;Sant'Agata Bolognese;VOLKSWAGEN GROUP;Passenger cars, Engines/Electric motors;Passenger cars;Lamborghini;11,134232;44,664776;2500;1900;3300
+acea-2f71f81f6c0a;Italy;Suzzara;IVECO GROUP;Light commercial vehicles;Light commercial vehicles;Iveco;10,742497;44,991873;2300;1700;3000
+acea-4c054633b5a6;Italy;Termoli (Campobasso);STELLANTIS;Engines/Electric motors, Batteries;Engines/Electric motors;Fiat, Alfa Romeo, Lancia, Jeep, Maseratti (petrol engines);14,995284;42,000533;2000;1500;2600
+acea-b61d8246ffeb;Italy;Teverola;FAAM;Batteries;Batteries;Lithium batteries;14,23381871;41,0151845;700;400;1200
+acea-1209d03f321b;Italy;Torino;IVECO GROUP;Engines/Electric motors, Batteries;Engines/Electric motors;by FPT Powertrain Technologies;7,686856;45,070312;3000;2300;3900
+acea-7051072bd299;Italy;Val di Sangro (Atessa);STELLANTIS (SEVELSUD);Light commercial vehicles;Light commercial vehicles;Fiat, Opel/Vauxhall, Peugeot, Citroën;14,44875;42,14862;5000;3800;6500
+acea-e938171534cf;Poland;Bielsko-Biała;STELLANTIS;Engines/Electric motors;Engines/Electric motors;;19,04191249;49,8436973;1600;800;2800
+acea-09816b75d913;Poland;Bolechowo;CAF GROUP;Buses;Buses;Solaris;16,97661254;52,5465548;1800;1400;2300
+acea-226840c46ded;Poland;Bydgoszcz;ARP E-VEHICLES;Buses;Buses;Pilea;18,06497889;53,0943265;600;300;1100
+acea-9d1928b6754e;Poland;Czechowice-Dziedzice;VALEO SIEMENS eAUTOMOTIVE;Engines/Electric motors;Engines/Electric motors;Electric engines;19,00004689;49,884437;1100;600;1900
+acea-8e4ee1b83844;Poland;Gliwice;STELLANTIS;Light commercial vehicles;Light commercial vehicles;Citroen, Fiat, Opel/Vauxhall, Peugeot;18,62464775;50,3192435;2000;1500;2600
+acea-fd6c3142d5d6;Poland;Jawor;MERCEDES-BENZ GROUP;Engines/Electric motors, Batteries;Engines/Electric motors;Mercedes-Benz;16,16255544;51,0911972;2000;1500;2600
+acea-e1ff1cc32109;Poland;Jelcz-Laskowice;TOYOTA MOTOR EUROPE;Engines/Electric motors;Engines/Electric motors;Toyota;17,29692123;51,0361797;1500;1100;2000
+acea-e1b3e431c9e5;Poland;Niepołomice;VOLKSWAGEN GROUP;Heavy duty vehicles;Heavy duty vehicles;MAN;20,17549969;50,0300093;1000;800;1300
+acea-560f833bb013;Poland;Polkowice;VOLKSWAGEN GROUP;Engines/Electric motors;Engines/Electric motors;Audi, SEAT, ŠKODA, Volkswagen;16,04525058;51,4948134;1800;900;3200
+acea-4a67078c9ed3;Poland;Poznań;VOLKSWAGEN GROUP;Light commercial vehicles;Light commercial vehicles;Ford, Volkswagen;17,03081969;52,4120521;5000;3800;6500
+acea-c593ab593015;Poland;Pruszków;IMPACT CLEAN POWER TECHNOLOGY;Batteries;Batteries;Lithium-ion batteries;20,83422626;52,173847;700;400;1200
+acea-ddff523330c7;Poland;Sanok;AUTOSAN;Buses;Buses;Autosan;22,21807202;49,5474753;600;300;1100
+acea-16e311640e58;Poland;Starachowice;VOLKSWAGEN GROUP;Buses;Buses;MAN;21,06010995;51,0556697;3000;2300;3900
+acea-ecc9ce703bbf;Poland;Słupsk;VOLKSWAGEN GROUP;Buses;Buses;Scania;17,01271211;54,4784142;800;600;1000
+acea-43bff4c27fc9;Poland;Tychy;STELLANTIS;Engines/Electric motors;Engines/Electric motors;;19,03655222;50,1025402;1000;800;1300
+acea-616fcef990dd;Poland;Tychy;STELLANTIS;Passenger cars;Passenger cars;Abarth, Alfa Romeo, Fiat, Jeep, Lancia;19,07604904;50,1046698;2500;1900;3300
+acea-47db80578f31;Poland;Wałbrzych;TOYOTA MOTOR EUROPE;Engines/Electric motors;Engines/Electric motors;Toyota;16,32531149;50,8086084;1500;1100;2000
+acea-dd33a2a89961;Poland;Wroclaw;VOLVO GROUP;Buses;Buses;Volvo Buses;17,1138628;51,1211158;700;400;1200
+acea-835f4ed946ef;Poland;Września;VOLKSWAGEN GROUP;Light commercial vehicles;Light commercial vehicles;MAN, Volkswagen;17,51732214;52,2985897;3000;2300;3900
+acea-74955c0f0f6d;Portugal;Mangualde;STELLANTIS;Light commercial vehicles;Light commercial vehicles;Citroën, Fiat, Opel, Peugeot;-7,766415;40,608372;1000;800;1300
+acea-4e8e021a9383;Portugal;Ovar;TOYOTA CAETANO PORTUGAL;Passenger cars;Passenger cars;Toyota;-8,625331;40,85964;500;400;700
+acea-c0a1e2ca18c1;Portugal;Palmela (Setubal);VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Volkswagen by VW AUTOEUROPA;-8,901694;38,569441;5000;3800;6500
+acea-0fa3fce13929;Portugal;Tramagal;DAIMLER TRUCK;Heavy duty vehicles;Heavy duty vehicles;Fuso;-8,254116;39,451625;500;400;700
+acea-fb9fd2e61806;Portugal;Vila Nova de Gaia (Porto);TOYOTA MOTOR EUROPE;Buses;Buses;Caetano, Toyota;-8,611785;41,123876;500;400;700
+acea-cf6ac4eb9cdb;Romania;Baia Mare;ATP EXODUS GROUP;Heavy duty vehicles, Buses;Heavy duty vehicles;Truston trucks, UpCity electric buses;23,50364299;47,6539689;1500;800;2600
+acea-d3e017aad176;Romania;Braşov;ROMAN;Heavy duty vehicles, Engines/Electric motors;Heavy duty vehicles;Roman;25,601198;45,657976;2200;1100;3900
+acea-afe2bba24350;Romania;Cernica;PRIME MOTORS-ROMBAT;Batteries;Batteries;Li-ion batteries;26,22560411;44,4202003;600;300;1100
+acea-3dc138739d42;Romania;Ciorogârla (Bucharest);BMC GROUP;Buses;Buses;Euro Bus Diamond;25,91881966;44,4426717;500;300;900
+acea-d84f097828e0;Romania;Craiova;FORD OF EUROPE;Passenger cars, Light commercial vehicles, Engines/Electric motors;Passenger cars;Ford;23,794881;44,330179;5400;5200;6600
+acea-ca56775d2c5c;Romania;Giurgiu;SIN CARS;Passenger cars;Passenger cars;Sin supercars;25,92970641;43,8184335;800;400;1400
+acea-d0af3e1e6be9;Romania;Mioveni (Pitesti);RENAULT GROUP;Passenger cars, Engines/Electric motors;Passenger cars;Dacia, Renault;24,93604661;44,9464616;6100;5800;7000
+acea-a5ded6993458;Slovakia;Bratislava;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Audi, Porsche, Skoda, Volkswagen;17,107137;48,145892;11500;8600;15000
+acea-db507d174e2e;Slovakia;Nitra;JAGUAR LAND ROVER;Passenger cars;Passenger cars;Land Rover;18,059114;48,352859;4500;3400;5900
+acea-cf8624beb1b5;Slovakia;Trnava;STELLANTIS;Passenger cars, Batteries;Passenger cars;"Peugeot, Citroën; Drive batteries";17,587819;48,380416;4000;3000;5200
+acea-a9fc8564460d;Slovakia;Voderady;INOBAT;Batteries;Batteries;Lithium-ion batteries;17,58465049;48,3007649;700;400;1200
+acea-0991c6a3617f;Slovakia;Zilina;HYUNDAI MOTOR GROUP;Passenger cars, Engines/Electric motors;Passenger cars;Kia;18,741952;49,22159;3700;2800;4800
+acea-633dc86cf130;Slovenia;Novo Mesto;RENAULT GROUP;Passenger cars;Passenger cars;Renault;15,171009;45,801082;1400;1100;1800
+acea-728ffb63eb68;Slovenia;Prevalje;TAB;Batteries;Batteries;Lithium-ion batteries;14,92380236;46,5475745;700;500;900
+acea-8d90e23e67ec;Spain;Aduna;IRIZAR;Buses;Buses;Irizar electric buses;-2,04000703;43,2052;600;300;1100
+acea-80f844f13536;Spain;Altsasu;SUNSUNDEGUI;Buses;Buses;Sunsundegui;-2,18783278;42,9019889;600;300;1100
+acea-77c6cec8454e;Spain;Arbúcies;AYATS;Buses;Buses;Ayats buses and coaches;2,523983111;41,8095168;600;300;1100
+acea-e86261b0f00b;Spain;Arbúcies;BEULAS S.A.U.;Buses;Buses;Beulas;2,514196468;41,8252605;600;300;1100
+acea-8b8b6352cc35;Spain;Landaben (Pamplona);VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Volkswagen;-1,686141;42,807818;5000;3800;6500
+acea-0338c44cfb93;Spain;Lazkao;IRIZAR;Heavy duty vehicles;Heavy duty vehicles;Irizar electric trucks;-2,18908188;43,0439089;1700;900;3000
+acea-cd25a51c2b28;Spain;Madrid;IVECO GROUP;Heavy duty vehicles;Heavy duty vehicles;Iveco;-3,70379;40,416775;2500;1900;3300
+acea-39a355c976a1;Spain;Madrid (Villaverde);STELLANTIS;Passenger cars;Passenger cars;Citroën;-3,7001822;40,3624983;1500;1100;2000
+acea-c546c09f0aa1;Spain;Martorell;VOLKSWAGEN GROUP;Passenger cars;Passenger cars;Audi, Cupra, Seat;1,923048;41,479504;9000;8500;10000
+acea-00fe2c853d78;Spain;Montmeló (Barcelona);HISPANO SUIZA;Passenger cars;Passenger cars;Hispano Suiza;2,278426304;41,5679889;800;400;1400
+acea-357dbbfa31de;Spain;Ormaiztegi;IRIZAR;Buses;Buses;Irizar;-2,25627;43,044062;600;300;1100
+acea-4e7b60c7e2c7;Spain;Palencia;RENAULT GROUP;Passenger cars;Passenger cars;Renault;-4,528802;42,009686;2400;1800;3100
+acea-f14643cb6413;Spain;Santiago de Compostela;CASTROSUA;Buses;Buses;Castrosua;-8,516841;42,9055;600;300;1100
+acea-acedff7c1acc;Spain;Tona;AYATS;Buses;Buses;Ayats buses and coaches;2,23092;41,84853;600;300;1100
+acea-f43d86158885;Spain;Valencia (Almusafes);FORD OF EUROPE;Passenger cars, Light commercial vehicles, Engines/Electric motors, Batteries;Passenger cars;"Ford; Lithium-ion battery packs";-0,413208;39,292765;4800;3600;6200
+acea-aa542a7e3dba;Spain;Valladolid;RENAULT GROUP;Passenger cars, Engines/Electric motors, Batteries;Passenger cars;"Mitsubishi, Renault; Lithium-ion batteries";-4,724532;41,652251;5000;3800;6500
+acea-f2d49a49ac9f;Spain;Vigo;STELLANTIS;Passenger cars, Light commercial vehicles, Engines/Electric motors, Batteries;Passenger cars;"Citroën, Fiat, Peugeot, Opel/Vauxhall, Toyota; Electric motors; Lithium-ion battery packs";-8,720727;42,240599;6300;6000;6600
+acea-516262df8037;Spain;Vitoria;MERCEDES-BENZ GROUP;Light commercial vehicles;Light commercial vehicles;Mercedes-Benz;-2,681792;42,859166;5000;3800;6500
+acea-f4b5005dff42;Spain;Zaragoza;STELLANTIS;Passenger cars, Batteries;Passenger cars;"Citroën, Lancia, Opel/Vauxhall, Peugeot; Lithium-ion batteries";-0,889085;41,648823;5000;3800;6500
+acea-e24dcdd0932c;Sweden;Skellefteå;NORTHVOLT;Batteries;Batteries;Lithium-ion batteries;21,08723961;64,7388903;0;0;0
+acea-240b94099c19;Sweden;Skövde;VOLVO CAR CORPORATION (GEELY);Engines/Electric motors;Engines/Electric motors;Volvo Cars;13,87138684;58,3770841;2000;1500;2600
+acea-932b0589e8bd;Sweden;Skövde;VOLVO GROUP;Engines/Electric motors;Engines/Electric motors;Volvo Group;13,85969885;58,3791721;2500;1900;3300
+acea-5149c3d95beb;Sweden;Södertälje;VOLKSWAGEN GROUP;Heavy duty vehicles, Engines/Electric motors, Batteries;Heavy duty vehicles;"Scania; Battery modules and packs";17,625689;59,195363;15000;14000;16000
+acea-c82cb9e0ce07;Sweden;Torslanda (Göteborg);VOLVO CAR CORPORATION (GEELY);Passenger cars;Passenger cars;Volvo cars;11,767669;57,723152;6500;6000;7000
+acea-8c734b96f08b;Sweden;Tuve (Göteborg);VOLVO GROUP;Heavy duty vehicles;Heavy duty vehicles;Volvo Trucks;11,97456;57,70887;3000;2300;3900
+acea-98eb2dfa1e8c;Sweden;Ängelholm;KOENIGSEGG AUTOMOTIVE AB;Passenger cars;Passenger cars;Koenigsegg sports cars;12,863881;56,245748;800;600;1000
+acea-11f63081f6df;The Netherlands;Deurne;EBUSCO;Buses;Buses;Ebusco electric buses;5,766804556;51,4543792;400;300;500
+acea-af802dbf64c1;The Netherlands;Eindhoven;DAF TRUCKS NV;Heavy duty vehicles, Engines/Electric motors, Batteries;Heavy duty vehicles;"DAF; Battery packs";5,469722;51,441642;7400;6800;7600
+acea-39c0fe2408cd;The Netherlands;Helmond;ELEO TECHNOLOGIES;Batteries;Batteries;Battery packs;5,622406218;51,4747961;600;300;1100
+acea-ed2b0525e347;The Netherlands;Lelystad;DONKERVOORT;Passenger cars;Passenger cars;Donkervoort sports cars;5,471422;52,518537;800;400;1400
+acea-adb89d5df1cb;The Netherlands;Valkenswaard;VDL GROEP;Buses;Buses;VDL Bus & Coach;5,453327;51,355496;600;300;1100
+acea-e21b496a99d2;The Netherlands;Veenendaal;GINAF;Heavy duty vehicles;Heavy duty vehicles;Ginaf heavy & special vehicles;5,554431;52,026301;1700;900;3000
+acea-0d13d00341c1;The Netherlands;Venlo;VDL GROUP;Light commercial vehicles;Light commercial vehicles;mini, midi bus by VDL Bus & Coach;6,172403;51,370375;1600;800;2800
+acea-2c7ec859284d;The Netherlands;Winschoten;HYZON MOTORS;Heavy duty vehicles;Heavy duty vehicles;Hyzon hydrogen-powered heavy duty vehicles;7,049181061;53,1483073;1400;700;2500
+acea-1a1736f042c8;The Netherlands;Zwolle;VOLKSWAGEN GROUP;Heavy duty vehicles;Heavy duty vehicles;Scania;6,083022;52,516775;3000;2300;3900
+acea-9c179fc6d116;United Kingdom;Ansty;GEELY UK LTD;Passenger cars, Light commercial vehicles;Passenger cars;London Electric Vehicle Company (LEVC);-1,40982;52,4313992;3700;1900;6500
+acea-3f6c867f7560;United Kingdom;Ballymena;WRIGHTBUS;Buses;Buses;Wright;-6,280221;54,865294;2000;1500;2600
+acea-efc995980824;United Kingdom;Burnaston;TOYOTA MOTOR EUROPE;Passenger cars;Passenger cars;Toyota;-1,570412;52,889015;3000;2300;3900
+acea-870d046b91da;United Kingdom;Coventry;EVE ENERGY;Batteries;Batteries;EVE Energy has allegedly pledged to create a battery plant on the outskirts of Coventry.;-1,510556;52,408056;700;400;1200
+acea-cb19e3638640;United Kingdom;Coventry;GEELY UK LTD;Passenger cars, Light commercial vehicles;Passenger cars;London Electric Vehicle Company (LEVC);-1,519693;52,406822;3700;1900;6500
+acea-0545d6e7d278;United Kingdom;Coventry;REE AUTOMOTIVE;Light commercial vehicles, Heavy duty vehicles;Light commercial vehicles;EV platform;-1,45396972;52,3760828;2100;1100;3700
+acea-9c5211f88d6f;United Kingdom;Cowley (Oxford);BMW GROUP;Passenger cars;Passenger cars;MINI;-1,232983;51,746426;3400;2600;4400
+acea-f3a9608bf376;United Kingdom;Crewe (Cheshire);VOLKSWAGEN GROUP;Passenger cars, Engines/Electric motors;Passenger cars;Bentley;-2,443821;53,100405;4000;3000;5200
+acea-5c48d8ba8888;United Kingdom;Dagenham;FORD OF EUROPE;Engines/Electric motors;Engines/Electric motors;Ford;0,14743;51,53889;2000;1500;2600
+acea-c214b1e2e5a2;United Kingdom;Darlington;CUMMINS;Engines/Electric motors;Engines/Electric motors;Engines for bus/coach and HDV;-1,5145633;54,519549;1500;1100;2000
+acea-fd8e8ee64793;United Kingdom;Dartford (Kent);CATERHAM;Passenger cars;Passenger cars;Caterham sports cars;0,274606886;51,4642694;800;400;1400
+acea-f4ab5e280264;United Kingdom;Deeside;TOYOTA MOTOR EUROPE;Engines/Electric motors;Engines/Electric motors;Toyota;-3,030351;53,202661;600;500;800
+acea-d89664886396;United Kingdom;Dunsfold;GORDON MURRAY AUTOMOTIVE;Passenger cars;Passenger cars;GMA supercar;-0,52993222;51,1221954;600;300;1100
+acea-95e973e8d87a;United Kingdom;Ellesmere Port;STELLANTIS;Passenger cars, Light commercial vehicles, Batteries;Passenger cars;Citroën, Fiat, Opel/Vauxhall, Peugeot;-2,897404;53,279812;1200;900;1600
+acea-d46680dcec75;United Kingdom;Falkirk;ALEXANDER DENNIS;Buses;Buses;Enviro (partnership with BYD for electric buses);-3,783913;56,001878;700;500;900
+acea-e139da69d805;United Kingdom;Garforth (Leeds);GINETTA;Passenger cars;Passenger cars;Ginetta sports racing car;-1,389877;53,792149;800;400;1400
+acea-0d75265cff01;United Kingdom;Gaydon (Warwick);ASTON MARTIN;Passenger cars;Passenger cars;Aston Martin sports cars;-1,469946;52,183553;3000;2300;3900
+acea-dca0bf385305;United Kingdom;Glasgow;HYDROGEN VEHICLE SYSTEMS (HVS);Heavy duty vehicles;Heavy duty vehicles;Hydrogen fuel cell trucks;-4,24510667;55,8406701;1700;900;3000
+acea-a27e5f5b318e;United Kingdom;Goodwood;BMW GROUP;Passenger cars;Passenger cars;Rolls Royce;-0,735111;50,868676;2500;1900;3300
+acea-df8365bb7114;United Kingdom;Halewood;JAGUAR LAND ROVER;Passenger cars;Passenger cars;Land Rover, Range Rover;-2,820975;53,370573;3700;2800;4800
+acea-1abd555f20ad;United Kingdom;Hams Hall;BMW GROUP;Engines/Electric motors;Engines/Electric motors;Petrol engines for BMW and MINI;-1,723087;52,529475;1200;900;1600
+acea-8878fecf7305;United Kingdom;Hams Hall;JAGUAR LAND ROVER;Batteries;Batteries;Lithium-ion battery packs;-1,70033777;52,5291111;800;400;1400
+acea-aaee3c36aec7;United Kingdom;Hethel (Norwich);LOTUS GROUP;Passenger cars;Passenger cars;Lotus sports cars;1,191918;52,555074;2000;1500;2600
+acea-bb7f28bb0ca5;United Kingdom;Larbert;ALEXANDER DENNIS;Buses;Buses;Enviro;-3,8342281;56,0334362;500;400;700
+acea-aeae50a74cba;United Kingdom;Leyland;PACCAR;Heavy duty vehicles;Heavy duty vehicles;DAF by Leyland Trucks;-2,695478;53,697931;1000;800;1300
+acea-6804f53bb93c;United Kingdom;Luton;STELLANTIS;Light commercial vehicles;Light commercial vehicles;Citroën, Fiat, Opel/Vauxhall, Peugeot;-0,420026;51,878671;0;0;0
+acea-3bf8c96bd4ec;United Kingdom;Malvern;MORGAN MOTOR COMPANY;Passenger cars;Passenger cars;Morgan sports cars;-2,319977;52,136618;800;400;1400
+acea-3ee1fcfdad27;United Kingdom;Northampton;COSWORTH;Engines/Electric motors;Engines/Electric motors;Diesel and petrol engines;-0,91383282;52,2318581;1400;700;2500
+acea-680ba7ed2712;United Kingdom;Oxford;MERCEDES-BENZ GROUP;Engines/Electric motors;Engines/Electric motors;E-motors by YASA;-1,29844812;51,8041198;1700;900;3000
+acea-d4d0585f2b6e;United Kingdom;Saint Athan;ASTON MARTIN;Passenger cars;Passenger cars;Aston Martin Lagonda;-3,433624;51,410837;3000;1500;5300
+acea-bfffef17f1a0;United Kingdom;Scarborough;ALEXANDER DENNIS;Buses;Buses;Enviro, Plaxton;-0,399752;54,283113;700;500;900
+acea-54e9c37356a7;United Kingdom;Sherburn-in-Elmet (Leeds);ASHOK LEYLAND;Buses;Buses;Switch Mobility electric buses;-1,22068528;53,789584;600;300;1100
+acea-25a7faa0f23b;United Kingdom;Solihull;JAGUAR LAND ROVER;Passenger cars;Passenger cars;Jaguar, Range Rover;-1,77761;52,411811;10000;8000;11000
+acea-f793721c37ab;United Kingdom;Sunderland;AESC GROUP;Batteries;Batteries;Lithium-ion batteries for Nissan;-1,46260788;54,9236324;1000;800;1300
+acea-669853ded8cd;United Kingdom;Sunderland;NISSAN MOTOR CORPORATION;Passenger cars, Engines/Electric motors, Batteries;Passenger cars;"Nissan; Battery packs";-1,383801;54,906869;6000;5500;6500
+acea-5470a182ff3d;United Kingdom;Thurso;LIONVOLT;Batteries;Batteries;3D solid-state batteries;-3,55188646;58,5957531;700;400;1200
+acea-5eb59520d5e1;United Kingdom;Tilbury;TEVVA;Heavy duty vehicles;Heavy duty vehicles;Electric and hydrogen trucks;0,350206642;51,4695764;1700;900;3000
+acea-79a8318dc9da;United Kingdom;Walliswood;TVR;Passenger cars;Passenger cars;TVR sports cars;-0,40218814;51,1325212;800;400;1400
+acea-788539b39981;United Kingdom;Warwick;DENNIS EAGLE;Heavy duty vehicles;Heavy duty vehicles;Dennis (waste collection);-1,584927;52,282316;1700;900;3000
+acea-f3352a8dceaa;United Kingdom;Woking;MCLAREN;Passenger cars;Passenger cars;Sports cars;-0,560035;51,316774;4000;3000;5200
+acea-7b40dbb6f7f1;United Kingdom;Wolverhampton;JAGUAR LAND ROVER;Engines/Electric motors;Engines/Electric motors;Jaguar;-2,12882;52,586973;1500;1100;2000

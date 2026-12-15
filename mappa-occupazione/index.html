@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dove lavora l'auto europea – Radar QN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap">
+<link rel="stylesheet" href="../assets/radar.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+<script src="../assets/radar.js"></script>
+<style>
+  .map-wrap { position: relative; margin-top: 18px; }
+  .map-wrap svg { overflow: hidden; background: var(--bg); touch-action: pan-y; cursor: grab; }
+  .map-wrap svg:active { cursor: grabbing; }
+  .land { fill: var(--grey-5); stroke: var(--bg); }
+  :root[data-theme="dark"] .land { fill: #26292b; }
+  .plant { stroke: var(--bg); transition: opacity 180ms ease; cursor: pointer; }
+  .plant.is-off { opacity: 0.07; pointer-events: none; }
+  .plant.is-hover { stroke: var(--ink); }
+  .zoom { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 4px; }
+  .zoom button { width: 30px; height: 30px; border: 1px solid var(--rule); background: var(--tip-bg); color: var(--ink);
+    font: 600 16px/1 var(--sans); border-radius: 2px; cursor: pointer; padding: 0; }
+  .zoom button:hover { border-color: var(--ink-2); }
+  .zoom button.rs { font-size: 11px; }
+  .legend { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 14px 28px; align-items: start; margin-top: 22px; }
+  @media (max-width: 559px) { .legend { grid-template-columns: 1fr; } }
+  .legend h3 { font-size: 12px; font-weight: 600; color: var(--ink-2); margin: 0 0 6px; letter-spacing: 0.01em; }
+  .types { display: flex; flex-wrap: wrap; gap: 6px; }
+  .types button { display: inline-flex; align-items: center; gap: 6px; font: 500 12.5px var(--sans); color: var(--ink);
+    background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 4px 10px 4px 8px; cursor: pointer; }
+  .types button:hover { border-color: var(--ink-2); }
+  .types button[aria-pressed="true"] { border-color: var(--ink); background: var(--tip-bg); }
+  .types .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .types small { color: var(--ink-2); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+  .sizes text { font-size: 11.5px; fill: var(--ink-2); }
+  .sizes circle { fill: none; stroke: var(--ink-2); stroke-width: 1; }
+  .sizes line { stroke: var(--rule); }
+  .rank { margin-top: 30px; }
+  .rank .row { display: grid; grid-template-columns: 112px minmax(0,1fr) 64px; align-items: center; gap: 8px; width: 100%;
+    background: none; border: 0; padding: 2px 0; font: 400 13px var(--sans); color: var(--ink); cursor: pointer; text-align: left; }
+  .rank .row .bar { height: 12px; background: transparent; position: relative; }
+  .rank .row .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--blue); border-radius: 0 2px 2px 0; }
+  .rank .row .v { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .rank .row.is-off { opacity: 0.35; }
+  .rank .row:hover .n { text-decoration: underline; }
+  @media (max-width: 400px) { .rank .row { grid-template-columns: 92px minmax(0,1fr) 56px; font-size: 12.5px; } }
+  .reset { font: 500 12px var(--sans); color: var(--blue); background: none; border: 0; padding: 0; cursor: pointer; margin-left: 8px; text-decoration: underline; }
+  .reset[hidden] { display: none; }
+  .lbl text { font-size: 12px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 3.5px; stroke-linejoin: round; pointer-events: none; }
+</style>
+</head>
+<body>
+<main class="radar">
+  <header>
+    <h1 class="r-title">Oltre quattro addetti su dieci dell'auto europea lavorano in Germania</h1>
+    <p class="r-sub">Occupati stimati negli stabilimenti di auto, veicoli commerciali, autobus, motori e batterie. Ogni cerchio è uno stabilimento</p>
+  </header>
+
+  <div class="r-big" id="big" aria-hidden="true">
+    <span class="r-big__num" id="big-num">&nbsp;</span>
+    <span class="r-big__label" id="big-label"></span>
+  </div>
+
+  <div class="legend">
+    <div>
+      <h3>Tipo di produzione prevalente <button class="reset" id="reset" hidden>Azzera filtri</button></h3>
+      <div class="types" id="types" role="group" aria-label="Filtra per tipo di produzione"></div>
+    </div>
+    <div>
+      <h3>Occupati stimati</h3>
+      <svg class="sizes" id="sizes" aria-hidden="true"></svg>
+    </div>
+  </div>
+
+  <figure class="r-chart" id="mappa" style="margin-top:14px">
+    <div class="map-wrap" id="map-wrap">
+      <div class="zoom">
+        <button id="zin" aria-label="Ingrandisci">+</button>
+        <button id="zout" aria-label="Riduci">−</button>
+        <button id="zrs" class="rs" aria-label="Ripristina vista">⟲</button>
+      </div>
+    </div>
+    <p class="r-note" id="map-note"></p>
+  </figure>
+
+  <footer class="r-foot">
+    <span>Fonte: Bruegel su dati ACEA</span>
+    <span>Elaborazione Radar – QN</span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var R = Radar, fmt = R.fmt;
+  var TYPES = [
+    { k: "Passenger cars", n: "Auto", c: "var(--blue-2)" },
+    { k: "Light commercial vehicles", n: "Veicoli commerciali leggeri", c: "var(--blue-4)" },
+    { k: "Heavy duty vehicles", n: "Veicoli pesanti", c: "var(--blue-1)" },
+    { k: "Buses", n: "Autobus", c: "var(--grey-3)" },
+    { k: "Engines/Electric motors", n: "Motori e motori elettrici", c: "var(--grey-1)" },
+    { k: "Batteries", n: "Batterie", c: "var(--red-3)" }
+  ];
+  var TY = {}; TYPES.forEach(function (t) { TY[t.k] = t; });
+  var PRODUCES_IT = { "Passenger cars": "auto", "Light commercial vehicles": "veicoli commerciali leggeri", "Heavy duty vehicles": "veicoli pesanti",
+    "Buses": "autobus", "Engines/Electric motors": "motori e motori elettrici", "Batteries": "batterie" };
+  var PAESI = { "Austria": "Austria", "Belgium": "Belgio", "Croatia": "Croazia", "Czechia": "Cechia", "Finland": "Finlandia", "France": "Francia",
+    "Germany": "Germania", "Hungary": "Ungheria", "Italy": "Italia", "Poland": "Polonia", "Portugal": "Portogallo", "Romania": "Romania",
+    "Slovakia": "Slovacchia", "Slovenia": "Slovenia", "Spain": "Spagna", "Sweden": "Svezia", "The Netherlands": "Paesi Bassi", "United Kingdom": "Regno Unito" };
+  var LABELS = { "Wolfsburg": "r", "Ingolstadt": "r", "Sindelfingen": "l" };
+
+  var wrap = document.getElementById("map-wrap");
+  var state = { types: new Set(), country: null };
+
+  Promise.all([R.loadCSV("../data/stabilimenti.csv"), d3.json("../data/countries-50m.json")]).then(function (res) {
+    var P = res[0].map(function (r) {
+      return { id: r.id, paese: r.paese, citta: r.citta, costr: r.costruttore, produce: r.produce, tipo: r.tipo, marchi: r.marchi,
+        lon: R.num(r.lon), lat: R.num(r.lat), dip: R.num(r.dip) || 0, min: R.num(r.dip_min), max: R.num(r.dip_max) };
+    }).filter(function (p) { return p.lon != null && p.lat != null; });
+    var land = topojson.feature(res[1], res[1].objects.countries);
+    var total = d3.sum(P, function (p) { return p.dip; });
+    var maxDip = d3.max(P, function (p) { return p.dip; });
+    var byC = d3.rollups(P, function (v) { return d3.sum(v, function (p) { return p.dip; }); }, function (p) { return p.paese; })
+      .sort(function (a, b) { return b[1] - a[1]; });
+    var nPaesi = byC.length, zeros = P.filter(function (p) { return p.dip === 0; }).length;
+    var deShare = byC[0][1] / total;
+
+    // ---- Big number ----
+    var f0 = function (v) { return fmt(v, 0); };
+    d3.select("#big-label").text("addetti stimati in " + P.length + " stabilimenti di " + nPaesi + " paesi: " + fmt(deShare * 100, 0) + "% in Germania");
+    d3.select("#big").style("display", null);
+    R.onFirstView(document.getElementById("big"), function () { R.countUp(d3.select("#big-num"), total, f0, "play"); });
+    d3.select("#big-num").text(R.reduced || !("IntersectionObserver" in window) ? f0(total) : f0(0));
+
+    // ---- Filtri per tipo ----
+    var counts = d3.rollup(P, function (v) { return v.length; }, function (p) { return p.tipo; });
+    var typesEl = d3.select("#types");
+    TYPES.forEach(function (t) {
+      typesEl.append("button").attr("type", "button").attr("aria-pressed", "false").attr("data-k", t.k)
+        .html('<span class="dot" style="background:' + t.c + '"></span>' + t.n + ' <small>' + (counts.get(t.k) || 0) + '</small>')
+        .on("click", function () {
+          if (state.types.has(t.k)) state.types.delete(t.k); else state.types.add(t.k);
+          update();
+        });
+    });
+    d3.select("#reset").on("click", function () { state.types.clear(); update(); });
+
+    // ---- Legenda dimensioni (si ridisegna con la mappa) ----
+    var byCrest = byC;
+    function inCountry(p) {
+      return true;
+    }
+    function visible(p) { return (!state.types.size || state.types.has(p.tipo)) && inCountry(p); }
+
+    var circles, zoomState = { k: 1 }, rScale;
+    function update() {
+      typesEl.selectAll("button").attr("aria-pressed", function () { return state.types.has(this.getAttribute("data-k")) ? "true" : "false"; });
+      d3.select("#reset").attr("hidden", state.types.size ? null : true);
+      if (circles) circles.classed("is-off", function (p) { return !visible(p); });
+      d3.selectAll(".lbl text").style("opacity", function (p) { return visible(p) ? 1 : 0.15; });
+      var vis = P.filter(visible);
+      d3.select("#map-note").html(
+        (state.types.size
+          ? "<b>" + vis.length + " stabilimenti</b> selezionati, " + fmt(d3.sum(vis, function (p) { return p.dip; })) + " addetti stimati. " : "") +
+        "Area dei cerchi proporzionale agli addetti. " + (zeros ? zeros + " stabilimenti con stima pari a zero sono mostrati come punti minimi. " : "") +
+        "Il tipo di produzione è quello indicato per primo da ACEA; gli stabilimenti con più produzioni mostrano il dettaglio nel tooltip.");
+    }
+
+    // ---- Mappa ----
+    var tip = R.tooltip(wrap);
+    function draw(w, phase) {
+      var narrow = R.isNarrow(w);
+      d3.select(wrap).select("svg").remove();
+      var pad = 6;
+      var mp = { type: "MultiPoint", coordinates: P.map(function (p) { return [p.lon, p.lat]; }) };
+      var proj = d3.geoAzimuthalEqualArea().rotate([-12, 0]).center([0, 52]);
+      proj.fitWidth(w - 2 * pad, mp);
+      var path = d3.geoPath(proj);
+      var b = path.bounds(mp);
+      var h = Math.round(b[1][1] - b[0][1] + 2 * pad);
+      var t = proj.translate();
+      proj.translate([t[0] + pad, t[1] - b[0][1] + pad]);
+
+      var svg = d3.select(wrap).insert("svg", ":first-child").attr("width", w).attr("height", h).attr("viewBox", [0, 0, w, h])
+        .attr("role", "img").attr("aria-label", "Mappa dell'Europa con " + P.length + " stabilimenti automotive; cerchi proporzionali agli addetti stimati, in totale " + fmt(total) + ". " + (PAESI[byC[0][0]]) + " ha " + fmt(deShare * 100, 0) + "% degli addetti.");
+      svg.append("title").text("Occupati negli stabilimenti automotive europei");
+      var g = svg.append("g");
+      g.append("g").selectAll("path").data(land.features).join("path").attr("class", "land").attr("d", path).attr("stroke-width", 0.6);
+
+      var rmax = narrow ? 13 : 21;
+      rScale = function (v) { return v <= 0 ? 1.4 : Math.max(1.6, Math.sqrt(v / maxDip) * rmax); };
+      var sorted = P.slice().sort(function (a, b) { return b.dip - a.dip; });
+      var cg = g.append("g");
+      circles = cg.selectAll("circle").data(sorted).join("circle")
+        .attr("class", "plant")
+        .attr("cx", function (p) { return proj([p.lon, p.lat])[0]; })
+        .attr("cy", function (p) { return proj([p.lon, p.lat])[1]; })
+        .attr("r", function (p) { return rScale(p.dip); })
+        .style("fill", function (p) { return TY[p.tipo].c; })
+        .style("fill-opacity", function (p) { return p.dip === 0 ? 0.0 : 0.82; })
+        .style("stroke-width", 0.6)
+        .each(function (p) { if (p.dip === 0) d3.select(this).style("stroke", "var(--ink-2)"); });
+      circles.classed("is-off", function (p) { return !visible(p); });
+      // punti con stima a zero: contorno visibile
+      circles.filter(function (p) { return p.dip === 0; }).style("fill", "none").style("stroke", "var(--ink-2)");
+
+      // etichette dirette sui tre stabilimenti più grandi
+      var lbl = g.append("g").attr("class", "lbl");
+      if (!narrow || true) {
+        sorted.slice(0, narrow ? 2 : 3).forEach(function (p) {
+          var side = LABELS[p.citta] || "r", r = rScale(p.dip), xy = proj([p.lon, p.lat]);
+          lbl.append("text").datum(p).attr("x", xy[0] + (side === "r" ? r + 4 : -r - 4)).attr("y", xy[1] + 4)
+            .attr("text-anchor", side === "r" ? "start" : "end").text(p.citta + " " + fmt(p.dip));
+        });
+      }
+
+      if (phase === "pre") circles.attr("r", 0);
+      if (phase === "play") circles.attr("r", 0).transition().delay(function (p, i) { return i * 3; }).duration(R.DUR).ease(R.EASE).attr("r", function (p) { return rScale(p.dip); });
+
+      // interazione
+      var touch = false;
+      circles.on("pointerenter pointermove", function (e, p) {
+        if (e.pointerType === "touch") return;
+        showTip(e, p, this);
+      }).on("pointerleave", function () { tip.hide(); circles.classed("is-hover", false); })
+        .on("pointerdown", function (e, p) { if (e.pointerType === "touch") { showTip(e, p, this); e.stopPropagation(); } });
+      function showTip(e, p, node) {
+        circles.classed("is-hover", function (q) { return q === p; });
+        var pt = d3.pointer(e, wrap);
+        var prod = p.produce.split(",").map(function (s) { return PRODUCES_IT[s.trim()] || s.trim(); }).join(", ");
+        var rowsT = [["Paese", PAESI[p.paese] || p.paese], ["Costruttore", p.costr], ["Produce", prod]];
+        if (p.marchi) rowsT.push(["Marchi", p.marchi]);
+        tip.show(R.tipHTML({
+          title: p.citta, value: p.dip > 0 ? fmt(p.dip) : "n.d.", unit: p.dip > 0 ? "addetti stimati" : "addetti",
+          rows: rowsT.map(function (r) { return ['<span style="white-space:nowrap">' + r[0] + "</span>", '<span style="text-align:right">' + r[1] + "</span>"]; }),
+          note: p.dip > 0 && p.min != null ? "Forchetta della stima: " + fmt(p.min) + " – " + fmt(p.max) : (p.dip === 0 ? "Stima pari a zero nei dati ACEA" : "")
+        }), pt[0], pt[1]);
+      }
+      R.dismissOutside(wrap, function () { tip.hide(); circles.classed("is-hover", false); });
+
+      // zoom con pulsanti e trascinamento (la rotellina non blocca lo scroll della pagina)
+      var z = d3.zoom().scaleExtent([1, 8]).translateExtent([[0, 0], [w, h]]).extent([[0, 0], [w, h]])
+        .filter(function (e) { return !e.button && (e.type !== "wheel" || e.ctrlKey) && e.type !== "touchstart" && e.type !== "touchmove" ? true : (e.type === "touchstart" && e.touches && e.touches.length > 1); })
+        .on("zoom", function (e) {
+          var k = e.transform.k;
+          g.attr("transform", e.transform);
+          g.selectAll(".land").attr("stroke-width", 0.6 / k);
+          circles.attr("r", function (p) { return rScale(p.dip) / Math.sqrt(k); }).style("stroke-width", 0.6 / k);
+          lbl.style("display", k > 1.01 ? "none" : null);
+          tip.hide();
+        });
+      svg.call(z);
+      d3.select("#zin").on("click", function () { svg.transition().duration(250).call(z.scaleBy, 1.7); });
+      d3.select("#zout").on("click", function () { svg.transition().duration(250).call(z.scaleBy, 1 / 1.7); });
+      d3.select("#zrs").on("click", function () { svg.transition().duration(250).call(z.transform, d3.zoomIdentity); });
+    }
+    update();
+    R.responsive("#mappa", function (w, phase) { draw(w, phase); });
+
+    // legenda dimensioni
+    var sz = d3.select("#sizes");
+    function drawSizes() {
+      var rm = R.isNarrow(wrap.getBoundingClientRect().width) ? 13 : 21;
+      var vals = [50000, 10000, 1000];
+      var W = 150, H = Math.max(rm * 2 + 4, 58);
+      sz.attr("width", W).attr("height", H).selectAll("*").remove();
+      var lastY = -99;
+      vals.forEach(function (v) {
+        var r = Math.max(1.6, Math.sqrt(v / maxDip) * rm);
+        sz.append("circle").attr("cx", rm + 2).attr("cy", H - r - 2).attr("r", r);
+        sz.append("line").attr("x1", rm + 2).attr("x2", rm * 2 + 14).attr("y1", H - 2 * r - 2).attr("y2", H - 2 * r - 2);
+        var ty = Math.max(H - 2 * r + 2, lastY + 13); lastY = ty;
+        sz.append("text").attr("x", rm * 2 + 18).attr("y", ty).text(fmt(v));
+      });
+    }
+    drawSizes(); window.addEventListener("resize", drawSizes);
+  }).catch(function (e) { R.fail(document.getElementById("mappa"), e); });
+})();
+</script>
+</body>
+</html>
