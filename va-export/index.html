@@ -25,7 +25,7 @@
 <body>
 <main class="radar">
   <header>
-    <h1 class="r-title" id="title">Export, valore aggiunto diretto e indiretto per regione</h1>
+    <h1 class="r-title" id="title">Il valore aggiunto dell'export nelle regioni italiane</h1>
     <p class="r-sub">Valore aggiunto generato dall'export: direttamente dalle industrie esportatrici e indirettamente dalle industrie a monte che le riforniscono</p>
   </header>
 
@@ -114,7 +114,6 @@
     var top = D.slice().sort(function (a, b) { return b.quota_diretto - a.quota_diretto; })[0];
     var low = D.slice().sort(function (a, b) { return a.quota_diretto - b.quota_diretto; })[0];
     var n = D.filter(function (d) { return d.quota_diretto > 50; }).length;
-    d3.select("#title").text("Export: " + top.nome + " prima per quota di valore aggiunto diretto, " + fmt(top.quota_diretto, 0) + "%");
     d3.select("#big-num").text(fmt(n, 0));
     d3.select("#big-label").text("regioni su " + D.length + " in cui oltre la metà del valore aggiunto dell'export nasce direttamente negli esportatori. Ultima: " + low.nome + ", con il " + fmt(low.quota_diretto, 0) + "% di quota diretta");
     d3.select("#big").style("display", null);

@@ -22,7 +22,7 @@
 <body>
 <main class="radar">
   <header>
-    <h1 class="r-title" id="title">Occupazione nell'auto, le regioni tra 2019 e 2022</h1>
+    <h1 class="r-title" id="title">L'occupazione nell'automotive nelle regioni italiane</h1>
     <p class="r-sub">Variazione percentuale degli occupati nell'automotive tra il 2019 e il 2022, per regione</p>
   </header>
 
@@ -76,7 +76,6 @@
     var asc = D.slice().sort(function (a, b) { return a.v - b.v; });
     var neg = D.filter(function (d) { return d.v < 0; }).length;
     var big = D.filter(function (d) { return d.v > 100; })[0];
-    d3.select("#title").text("Auto, occupati in calo in " + asc[0].nome + " (" + sg(asc[0].v).replace("-", "−") + ") e " + asc[1].nome + " (" + sg(asc[1].v).replace("-", "−") + ")");
     d3.select("#big-num").text(fmt(neg, 0));
     d3.select("#big-label").text("regioni su " + D.length + " con dati hanno meno occupati nell'automotive nel 2022 rispetto al 2019");
     d3.select("#big").style("display", null);
