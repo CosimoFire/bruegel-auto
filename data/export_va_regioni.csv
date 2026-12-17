@@ -1,0 +1,22 @@
+nuts;regione;va_diretto;va_indiretto;quota_diretto;quota_indiretto
+ITC1;Piemonte;0,1365;0,1086;55,7;44,3
+ITC2;Valle d'Aosta;0,0649;0,0888;42,2;57,8
+ITC3;Liguria;0,0851;0,1013;45,7;54,3
+ITC4;Lombardia;0,117;0,1042;52,9;47,1
+ITF1;Abruzzo;0,1307;0,1053;55,4;44,6
+ITF2;Molise;0,1074;0,0931;53,6;46,4
+ITF3;Campania;0,1099;0,1079;50,5;49,5
+ITF4;Puglia;0,1126;0,1064;51,4;48,6
+ITF5;Basilicata;0,117;0,1006;53,8;46,2
+ITF6;Calabria;0,0741;0,0892;45,4;54,6
+ITG1;Sicilia;0,0839;0,093;47,4;52,6
+ITG2;Sardegna;0,0756;0,0991;43,3;56,7
+ITH1;Bolzano;0,0774;0,0788;49,6;50,4
+ITH2;Trento;0,0866;0,088;49,6;50,4
+ITH3;Veneto;0,1457;0,1113;56,7;43,3
+ITH4;Friuli-Venezia Giulia;0,1219;0,1012;54,6;45,4
+ITH5;Emilia-Romagna;0,1353;0,1043;56,5;43,5
+ITI1;Toscana;0,1323;0,1016;56,6;43,4
+ITI2;Umbria;0,1259;0,1153;52,2;47,8
+ITI3;Marche;0,1618;0,1155;58,4;41,6
+ITI4;Lazio;0,0725;0,0935;43,7;56,3
