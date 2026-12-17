@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dal China Shock 1.0 al 2.0 – Radar QN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap">
+<link rel="stylesheet" href="../assets/radar.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="../assets/radar.js"></script>
+<style>
+  .tl { position: relative; margin: 26px 0 8px; padding-left: 34px; }
+  .tl::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--rule); }
+  .tl__fill { position: absolute; left: 7px; top: 8px; width: 2px; height: 0; background: var(--blue); }
+  .st { position: relative; padding: 0 0 30px; opacity: 1; transition: opacity 500ms ease, transform 500ms ease; }
+  .st.is-pre { opacity: 0; transform: translateY(10px); }
+  .st:last-child { padding-bottom: 0; }
+  .st__dot { position: absolute; left: -34px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 2px solid var(--blue); box-sizing: border-box; }
+  .st--now .st__dot { border-color: var(--red); background: var(--red); }
+  .st__tag { font: 600 12px var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--blue); margin: 0 0 3px; }
+  .st--now .st__tag { color: var(--red); }
+  .st__title { font: 700 21px/1.2 var(--serif); color: var(--ink); margin: 0 0 6px; }
+  .st__text { font: 400 15px/1.5 var(--sans); color: var(--ink); margin: 0; }
+  .st__text b { font-weight: 700; color: var(--blue); }
+  .st--now .st__text b { color: var(--red); }
+  @media (prefers-reduced-motion: reduce) { .st { transition: none; } }
+</style>
+</head>
+<body>
+<main class="radar">
+  <header>
+    <h1 class="r-title">Dal China Shock 1.0 al 2.0</h1>
+    <p class="r-sub">Come è cambiata l'ondata di export cinese, dall'ingresso nel WTO a oggi</p>
+  </header>
+
+  <ol class="tl" id="tl" style="list-style:none;margin-left:0"><span class="tl__fill" id="fill"></span></ol>
+
+  <footer class="r-foot">
+    <span>Fonte: testi della redazione</span>
+    <span>Elaborazione Radar – QN</span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var R = Radar, tl = document.getElementById("tl");
+  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+  function mark(text, ev) {
+    var t = esc(text);
+    (ev || "").split("|").forEach(function (e) { if (e && t.indexOf(esc(e)) >= 0) t = t.replace(esc(e), "<b>" + esc(e) + "</b>"); });
+    return t;
+  }
+  R.loadCSV("../data/china-shock.csv").then(function (rows) {
+    var last = rows.length - 1;
+    rows.forEach(function (r, i) {
+      var li = document.createElement("li");
+      li.className = "st" + (i === last ? " st--now" : "") + (R.reduced ? "" : " is-pre");
+      li.innerHTML = '<span class="st__dot"></span><p class="st__tag">' + esc(r.tag) + '</p><h2 class="st__title">' + esc(r.titolo) + '</h2><p class="st__text">' + mark(r.testo, r.evidenza) + '</p>';
+      tl.appendChild(li);
+      if (!R.reduced) R.onFirstView(li, function () {
+        li.classList.remove("is-pre");
+        var f = document.getElementById("fill");
+        f.style.transition = "height 600ms ease";
+        f.style.height = (li.offsetTop + 11) + "px";
+      });
+    });
+    if (R.reduced) document.getElementById("fill").style.height = (tl.lastChild.offsetTop + 11) + "px";
+  }).catch(function (e) { R.fail(tl, e); });
+})();
+</script>
+</body>
+</html>
