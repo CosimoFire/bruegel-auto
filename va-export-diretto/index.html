@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Export, il valore aggiunto diretto nelle regioni italiane – Radar QN</title>
+<title>Il valore aggiunto generato direttamente dalle esportazioni nelle regioni italiane – Radar QN</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap">
@@ -12,22 +12,20 @@
 <script src="../assets/radar.js"></script>
 <script src="../assets/mappa-regioni.js"></script>
 <style>
-  .tabs { display: inline-flex; gap: 6px; margin-top: 18px; }
-  .tabs button { font: 500 12.5px var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
-  .tabs button:hover { border-color: var(--ink-2); }
-  .tabs button[aria-pressed="true"] { border-color: var(--ink); background: var(--tip-bg); font-weight: 600; }
   .reg { stroke: var(--bg); stroke-width: 0.8; transition: opacity 160ms ease; cursor: pointer; }
   .reg.is-off { opacity: 0.28; }
   .reg.is-hover { stroke: var(--ink); stroke-width: 1.4; }
-  .r-key { margin-top: 14px; }
   .mapbox { max-width: 460px; margin: 0 auto; }
+  .grad { margin: 16px 0 0; max-width: 460px; }
+  .grad__bar { height: 10px; border-radius: 2px; background: linear-gradient(to right, var(--blue-5), var(--blue-4), var(--blue-3), var(--blue-2), var(--blue-1)); }
+  .grad__lab { display: flex; justify-content: space-between; font: 500 12px var(--sans); color: var(--ink-2); font-variant-numeric: tabular-nums; margin-top: 4px; }
 </style>
 </head>
 <body>
 <main class="radar">
   <header>
-    <h1 class="r-title" id="title">Export, il valore aggiunto diretto nelle regioni italiane</h1>
-    <p class="r-sub">Valore aggiunto generato dall'export direttamente dalle industrie esportatrici, per regione</p>
+    <h1 class="r-title" id="title">Il valore aggiunto generato direttamente dalle esportazioni nelle regioni italiane</h1>
+    <p class="r-sub">Quote sul totale</p>
   </header>
 
   <div class="r-big" id="big" aria-hidden="true">
@@ -35,17 +33,16 @@
     <span class="r-big__label" id="big-label"></span>
   </div>
 
-  <div class="tabs" role="group" aria-label="Scegli la misura">
-    <button type="button" data-m="val" aria-pressed="true">Valori assoluti</button>
-    <button type="button" data-m="quo" aria-pressed="false">Quote sul totale</button>
+  <div class="grad" aria-hidden="true">
+    <div class="grad__bar"></div>
+    <div class="grad__lab"><span>40%</span><span>45%</span><span>50%</span><span>55%</span><span>60%</span></div>
   </div>
-  <div class="r-key" id="key" aria-hidden="true"></div>
 
   <figure class="r-chart" id="maps" style="margin-top:20px">
     <div class="mapbox">
-      <div class="r-chart" id="p-dir"><p class="r-chart__head">Diretto</p><p class="r-chart__sub">Industrie esportatrici</p><div class="mp"></div></div></div>
+      <div class="r-chart" id="p-dir"><p class="r-chart__head">Diretto</p><p class="r-chart__sub">Industrie esportatrici</p><div class="mp"></div></div>
     </div>
-    <p class="r-note" id="note"></p>
+    <p class="r-note" id="note">Quota sul valore aggiunto totale dell'export della regione (diretto + indiretto = 100%). Scala unica, uguale a quella dell'altra mappa dell'export. Passa il cursore (o tocca) su una regione per i dati.</p>
   </figure>
 
   <footer class="r-foot">
@@ -57,72 +54,41 @@
 <script>
 (function () {
   var R = Radar, fmt = R.fmt;
-  var MODES = {
-    val: { dec: 3, dir: "va_diretto", ind: "va_indiretto", th: [0.08, 0.10, 0.12, 0.14],
-      lab: function (a, b, i, n) { return i === 0 ? "meno di " + fmt(b, 2) : (i === n - 1 ? fmt(a, 2) + " o più" : fmt(a, 2) + " – " + fmt(b, 2)); } },
-    quo: { dec: 1, dir: "quota_diretto", ind: "quota_indiretto", th: [44, 48, 52, 56], suf: "%",
-      lab: function (a, b, i, n) { return i === 0 ? "meno di " + fmt(b, 0) + "%" : (i === n - 1 ? fmt(a, 0) + "% o più" : fmt(a, 0) + " – " + fmt(b, 0) + "%"); } }
-  };
-  var COL = ["var(--blue-5)", "var(--blue-4)", "var(--blue-3)", "var(--blue-2)", "var(--blue-1)"];
-  var mode = "val", D = [], byId = {}, geo, fig = document.getElementById("maps"), tip;
+  var KEY = "quota_diretto", D = [], byId = {}, geo, fig = document.getElementById("maps"), tip;
+  var STOPS = [40, 45, 50, 55, 60];
 
-  function scale(m) { return d3.scaleThreshold().domain(MODES[m].th).range(COL); }
-
-  function key() {
-    var M = MODES[mode], th = M.th, k = d3.select("#key").html("");
-    COL.forEach(function (c, i) {
-      var a = i ? th[i - 1] : null, b = i < th.length ? th[i] : null;
-      k.append("span").html('<i class="sw" style="background:' + c + '"></i>' + M.lab(a, b, i, COL.length));
-    });
-  }
-
-  function note() {
-    var M = MODES[mode];
-    var s = mode === "val"
-      ? "Valori assoluti del valore aggiunto dell'export, come riportati nel dataset: unica scala per i due pannelli, quindi confrontabili. "
-      : "Quota sul valore aggiunto totale dell'export della regione (diretto + indiretto = 100%). Unica scala per i due pannelli. ";
-    d3.select("#note").text(s + "Passa il cursore (o tocca) su una regione per i dati.");
+  function scale() {
+    var cs = getComputedStyle(document.documentElement);
+    var cols = [5, 4, 3, 2, 1].map(function (i) { return cs.getPropertyValue("--blue-" + i).trim(); });
+    return d3.scaleLinear().domain(STOPS).range(cols).clamp(true);
   }
 
   function draw(w, phase) {
-    var M = MODES[mode], sc = scale(mode), pw = Math.min(w, 460);
-    [["p-dir", M.dir, "diretto"]].forEach(function (p) {
-      var host = document.querySelector("#" + p[0] + " .mp");
-      var vals = D.map(function (d) { return d[p[1]]; });
-      RegMap.draw({ fig: fig, host: host, w: pw, geo: geo, phase: phase, tipObj: tip,
-        aria: "Mappa del valore aggiunto " + p[2] + " dell'export per regione. Valori da " + fmt(d3.min(vals), M.dec) + (M.suf || "") + " a " + fmt(d3.max(vals), M.dec) + (M.suf || "") + ".",
-        fill: function (id) { return byId[id] ? sc(byId[id][p[1]]) : null; },
-        tip: function (id) {
-          var d = byId[id];
-          return R.tipHTML({ title: d.nome, value: fmt(d[p[1]], M.dec) + (M.suf || ""), unit: p[2],
-            rows: mode === "val"
-              ? [["Diretto", fmt(d.va_diretto, 3)], ["Indiretto", fmt(d.va_indiretto, 3)], ["Quota diretta", fmt(d.quota_diretto, 1) + "%"]]
-              : [["Diretto", fmt(d.quota_diretto, 1) + "%"], ["Indiretto", fmt(d.quota_indiretto, 1) + "%"]] });
-        } });
-    });
+    var sc = scale(), pw = Math.min(w, 460);
+    var vals = D.map(function (d) { return d[KEY]; });
+    RegMap.draw({ fig: fig, host: document.querySelector("#p-dir .mp"), w: pw, geo: geo, phase: phase, tipObj: tip,
+      aria: "Mappa della quota di valore aggiunto diretto dell'export per regione. Valori da " + fmt(d3.min(vals), 1) + "% a " + fmt(d3.max(vals), 1) + "%.",
+      fill: function (id) { return byId[id] ? sc(byId[id][KEY]) : null; },
+      tip: function (id) {
+        var d = byId[id];
+        return R.tipHTML({ title: d.nome, value: fmt(d[KEY], 1) + "%", unit: "diretto",
+          rows: [["Diretto", fmt(d.quota_diretto, 1) + "%"], ["Indiretto", fmt(d.quota_indiretto, 1) + "%"]] });
+      } });
   }
 
   Promise.all([R.loadCSV("../data/export_va_regioni.csv"), d3.json("../data/regioni-nuts2.geojson")]).then(function (res) {
     D = res[0].map(function (r) {
-      return { id: r.nuts, nome: r.regione, va_diretto: R.num(r.va_diretto), va_indiretto: R.num(r.va_indiretto),
-        quota_diretto: R.num(r.quota_diretto), quota_indiretto: R.num(r.quota_indiretto) };
+      return { id: r.nuts, nome: r.regione, quota_diretto: R.num(r.quota_diretto), quota_indiretto: R.num(r.quota_indiretto) };
     });
     D.forEach(function (d) { byId[d.id] = d; });
     geo = res[1];
     tip = R.tooltip(fig);
 
-    var n = D.filter(function (d) { return d.quota_diretto > 50; }).length;
+    var n = D.filter(function (d) { return d[KEY] > 50; }).length;
     d3.select("#big-num").text(fmt(n, 0));
     d3.select("#big-label").text("regioni su " + D.length + " in cui oltre la metà del valore aggiunto dell'export nasce direttamente nelle industrie esportatrici");
     d3.select("#big").style("display", null);
     R.onFirstView(document.getElementById("big"), function () { R.countUp(d3.select("#big-num"), n, function (v) { return fmt(v, 0); }, "play"); });
-
-    d3.selectAll(".tabs button").on("click", function () {
-      mode = this.getAttribute("data-m");
-      d3.selectAll(".tabs button").attr("aria-pressed", function () { return this.getAttribute("data-m") === mode ? "true" : "false"; });
-      tip.hide(); key(); note(); draw(Math.floor(fig.getBoundingClientRect().width), "static");
-    });
-    key(); note();
     R.responsive(fig, draw);
   }).catch(function (e) { R.fail(fig, e); });
 })();
